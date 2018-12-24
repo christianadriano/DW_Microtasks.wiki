@@ -8,9 +8,9 @@ The experiments comprised locating the root-cause of software failures in 18 pop
 
 ### The data
 Each line in the data set corresponds to the outcome of a small task (microtasks) performed by a crowd of programmers. 
-The data files will be available on a public repository (soon!). Meanwhile you can look at the paper draft available [here](https://arxiv.org/abs/1612.03015).
+The data files will be available on a public repository (soon!). Meanwhile, you can look at the paper draft available [here](https://arxiv.org/abs/1612.03015).
 
-### The data wrangling (what this project is about)
+### The data wrangling steps
 There are two file formats (different separators). Moreover, the two experiments produced files with different content, i.e., fields. Therefore, I needed to support this diversity while reusing a single workflow to consolidate microtasks and the anonymized participant data.
 
 My choice was to use two abstractions - one to deal with the different formats (parsing) and other to deal with different content. These two concerns are implemented respectively in the classes MergeFile and Parser (Figure-1). I designed their dependencies in a way that allowed me to vary the merging and parsing strategies. This was possible by adopting the [Strategy Design Pattern](https://en.wikipedia.org/wiki/Strategy_pattern).
