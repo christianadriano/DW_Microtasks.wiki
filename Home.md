@@ -1,7 +1,10 @@
 # Data wrangling (DW) of experiment data on fault localization microtasks
 
-### The experiment (how the data was generated)
-This Python project does data cleaning, formatting, and consolidating of the data from two large scale experiments. The experiments comprised locating the root-cause of software failures in 18 popular open source software projects. The experiment participants were programmers recruited on Mechanical Turk. Programmers performed microtasks that consisted each of a question about the relationship between a program statement and a software failure. 
+### About the project
+This Python project does data cleaning, formatting, and consolidating of the data from two large scale experiments. 
+
+### How the data was generated
+The experiments comprised locating the root-cause of software failures in 18 popular open source software projects. The experiment participants were programmers recruited on Mechanical Turk. Programmers performed microtasks that consisted each of a question about the relationship between a program statement and a software failure. 
 
 ### The data
 Each line in the data set corresponds to the outcome of a small task (microtasks) performed by a crowd of programmers. 
